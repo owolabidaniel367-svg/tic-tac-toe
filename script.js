@@ -1,6 +1,6 @@
 const grid = document.getElementById("grid-container")
 
-let turn = false
+let turn = true
 let board = []
 let gameState = []
 
@@ -28,7 +28,7 @@ for (let i = 0; i < 3; i++) {
     board.push(rows)
     gameState.push(gamerows)
 }
- setTimeout(comp, 400)
+ 
 
 function write(e) {
 
