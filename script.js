@@ -55,7 +55,7 @@ function write(e) {
         turn = false
 
         if (!turn) {
-            setTimeout(comp, 400)
+            comp()
         }
     }
 }
